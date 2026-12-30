@@ -20,7 +20,7 @@ The build defaults to `SOURCE_DATE_EPOCH=1797984000`. Different TeX resources, e
 
 ## Archived layout
 
-The original [note.typ](note.typ) corresponds to the [v1.1.0 PDF](https://github.com/Myles-Li/lora-merge-capacity/releases/download/v1.1.0/note.pdf). With the Typst Python binding pinned in [requirements.txt](requirements.txt), the earlier build command is
+The original [note.typ](note.typ) corresponds to the [v1.1.0 PDF](https://github.com/Myles-AI-Research/lora-merge-capacity/releases/download/v1.1.0/note.pdf). With the Typst Python binding pinned in [requirements.txt](requirements.txt), the earlier build command is
 
 ```sh
 python -c "import typst; typst.compile('note.typ',output='earlier.pdf',ignore_system_fonts=True,timestamp=1797897600)"
