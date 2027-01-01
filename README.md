@@ -1,5 +1,7 @@
 # LoRA Merge Capacity
 
+[简体中文](README.zh.md)
+
 Two adapters teach the same base model different skills. Your server can keep one adapter. How many rank units must it have to match both teachers within the limits you set?
 
 In [this example](example.json), one teacher changes the first layer and the other changes the second. Every weighted average test can pass with **one** rank unit. A single update meeting both limits needs **two**. You can check both claims without running an optimizer.
